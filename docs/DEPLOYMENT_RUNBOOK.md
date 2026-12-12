@@ -73,3 +73,18 @@ Validar de nuevo dominio y Booksy tras volver atrás y registrar causa/release r
 ## Última entrega local organizada
 
 Código revisable: `3b116c8c3d78fd7066204bf94a9552d6965592d0`. Respaldo portátil actualizado: `../dreamteam-barbershop-backups/dreamteam-performance-ready-20261103.bundle`, con verificación de bundle y procedencia en su sidecar exterior. Las evidencias de esta ronda están en `docs/evidence/2026-11-03/performance/`. Los reportes completos y capturas adicionales están fuera del repo; no contienen datos de cuentas privadas. No se ha creado PR ni preview remoto, y no hay autorización final de publicación o cambio de cuenta.
+
+
+## Ronda editorial — 1 de diciembre de 2026
+
+La base actual de la ronda es main f7aa945d1bb0589ac810921383948402461b6a49, no los SHAs históricos de noviembre documentados arriba. Preparar PR codex/expand-barber-guides, verificar check y preview Firebase aislado y pedir la aprobación final que exige el prompt maestro antes del dispatch de producción. Presentar SHA exacto, doce guías, riesgos de revisión SEO/Auto ads y rollback a la release anterior. Cerrar el PR revierte una entrega no publicada; tras publicación, usar la release previa de Firebase o revert del merge y validación, sin force-push. Falta sesión GitHub con escritura para subir esta rama. Detalle en CONTENT_UPDATE_REVIEW.md.
+
+
+## Revisión AdSense — 11 de diciembre de 2026
+
+Para el experimento de AdSense no se necesita despliegue Firebase. El borrador termina en Just review your settings first; falta la aprobación final del propietario antes de Run experiment. Verificar dominio, única opción de chips off, 50%/90 días y ganador automático off. Comprobar estado de ejecución después de aprobar y enviar; revertir con Keep original si hace falta. La publicación de los artículos locales permanece separada. Detalle en ADSENSE_REVIEW_2026-12-11.md.
+
+
+## Publicación autorizada — 11 de diciembre de 2026
+
+El propietario indicó «publica los nuevos articulos». Esta instrucción autoriza publicar la ronda editorial revisada (seis artículos nuevos, seis originales mejorados, colección y navegación) sin pedir de nuevo la aprobación final de esa publicación. Rama remota codex/expand-barber-guides creada por la sesión del propietario; código y assets revisados ya subidos mediante la interfaz de GitHub. Falta completar PR/preview y el workflow manual de producción. Mantener como rollback la versión previa de Firebase o el commit main f7aa945d1bb0589ac810921383948402461b6a49. La autorización de artículos no inicia el experimento de chips de AdSense, que sigue como borrador pendiente. Registrar SHA/PR/URL y verificación real al finalizar; no confundir commits con un despliegue.
