@@ -1,48 +1,186 @@
 {
   "hairtipsandroots.html": {
-    "title": "5 Tips for Split Ends",
-    "description": "Practical hair care tips from Dream Team Barbershop: regular trims, gentle styling and caring for your ends.",
-    "summary": "Explore trims, conditioning, styling heat, gentle brushing and sun protection in this five-tip guide.",
+    "title": "Split Ends: What a Trim Can and Cannot Fix",
+    "description": "Understand split ends, plan a trim without losing unnecessary length, and make gentler choices when drying and styling your hair.",
+    "summary": "Spot damaged ends, discuss how much to trim, and reduce everyday friction and heat.",
     "category": "Hair care",
-    "sections": ["Tip 1: Regular trim", "Tip 2: Proper hydration", "Tip 3: Avoid excessive heat", "Tip 4: Smooth brushing and combing", "Tip 5: Sun protection"]
+    "updated": "2026-12-01",
+    "sections": [
+      "Start with what you can see",
+      "Agree on a trim before the scissors come out",
+      "Make drying and detangling gentler",
+      "Review the heat your style needs",
+      "Bring a clear goal to your next visit"
+    ]
   },
   "hairtype.html": {
-    "title": "Choosing Shampoo for Your Hair Type",
-    "description": "Explore hair types and shampoo choices in this grooming guide from Dream Team Barbershop in Florence, KY.",
-    "summary": "Start with your hair type, then explore the guide’s suggestions for reading shampoo labels and choosing products.",
+    "title": "Choosing Shampoo for Your Hair and Scalp",
+    "description": "Choose shampoo by looking at scalp oiliness, hair texture, styling buildup and product instructions, rather than a one-size-fits-all routine.",
+    "summary": "Separate scalp needs from hair texture and make a practical product choice without buying a whole new routine.",
     "category": "Hair care",
-    "sections": ["Identify your hair type:", "Tips for choosing the right shampoo:"]
+    "updated": "2026-12-01",
+    "sections": [
+      "Describe your starting point",
+      "Match the label to a specific need",
+      "Wash the scalp and condition the hair",
+      "Change one thing at a time",
+      "Bring useful details to the chair"
+    ]
   },
   "beardhealth.html": {
-    "title": "Keeping Your Beard Soft and Tangle-Free",
-    "description": "A beard grooming guide covering washing, conditioning, combing and regular trims from Dream Team Barbershop.",
-    "summary": "Read about washing, beard balm, combing and trimming as parts of an everyday beard routine.",
+    "title": "Keeping Your Beard Soft and Easy to Comb",
+    "description": "Build a manageable beard routine with gentle washing, suitable skin care, careful combing and a trim planned around your preferred shape.",
+    "summary": "Separate cleansing, skin comfort and shaping so you can address what your beard actually needs.",
     "category": "Beard care",
-    "sections": ["Tip 1: Proper Cleaning", "Tip 3: Using beard balm", "Tip 4: Regular hairstyle", "Tip 5: Trimming ends"]
+    "updated": "2026-12-01",
+    "sections": [
+      "Clean the skin beneath the beard",
+      "Choose care for your skin type",
+      "Detangle without forcing the comb",
+      "Decide what you want a trim to change",
+      "Keep the routine easy to repeat"
+    ]
   },
   "beardgrowth.html": {
-    "title": "A Guide to Caring for Your First Beard",
-    "description": "Starting a beard? Explore a simple grooming routine for cleaning, conditioning, combing and shaping facial hair.",
-    "summary": "Follow the guide’s five sections, from growing your beard to cleaning, conditioning, combing and shaping it.",
+    "title": "Your First Beard: A Practical Grooming Plan",
+    "description": "Growing your first beard? Set a realistic style goal, track your shape, discuss the outline and keep everyday grooming simple.",
+    "summary": "Plan your first beard around the growth you have and the amount of upkeep you want.",
     "category": "Beard care",
-    "sections": ["Step 1: Grow the beard", "Step 2: Daily cleaning", "Step 3: Moisturize and Condition", "Step 4: Combing and detangling", "Step 5: Trimming and Maintenance"]
+    "updated": "2026-12-01",
+    "sections": [
+      "Choose a direction, not a deadline",
+      "Keep a record before changing the outline",
+      "Ask for an outline you can maintain",
+      "Build care around comfort",
+      "Use your next visit to refine the plan"
+    ]
   },
   "healthyscalp.html": {
-    "title": "Everyday Scalp Care",
-    "description": "Explore a guide to scalp cleansing, washing habits and everyday hair care at Dream Team Barbershop.",
-    "summary": "Browse the scalp care guide’s sections on cleansing, washing habits, massage, hydration and protection.",
+    "title": "Everyday Scalp Care Without the Guesswork",
+    "description": "Keep track of scalp comfort, rinse products carefully and know when recurring flakes or irritation deserve professional attention.",
+    "summary": "Build a simple wash routine and separate ordinary grooming decisions from symptoms that need attention.",
     "category": "Scalp care",
-    "sections": ["Tip 1: Proper Cleaning", "Tip 2: Avoid over-washing", "Tip 3: Scalp massage", "Tip 4: Proper hydration", "Tip 5: Sun and thermal protection"]
+    "updated": "2026-12-01",
+    "sections": [
+      "Make your routine easy to describe",
+      "Focus on the wash and rinse",
+      "Treat flakes as a clue, not a diagnosis",
+      "Keep the next haircut conversation specific",
+      "Know when to get help"
+    ]
   },
   "itchyscalp.html": {
-    "title": "Caring for an Itchy Scalp",
-    "description": "Read our scalp care guide and explore everyday grooming habits. Persistent symptoms need a qualified health professional.",
-    "summary": "Browse the scalp care guide. Persistent symptoms need advice from a qualified healthcare professional.",
+    "title": "An Itchy Scalp: What to Check Before Trying More Products",
+    "description": "Record product changes and recurring symptoms, avoid scratching, and understand when an itchy scalp needs a dermatologist rather than a home remedy.",
+    "summary": "A practical checklist for product irritation and persistent itch, with links to dermatology guidance.",
     "category": "Scalp care",
-    "sections": ["Tip 1: Keep your scalp clean", "Tip 2: Avoid scratching", "Tip 3: Use natural remedies", "Tip 4: Avoid irritating products"]
+    "updated": "2026-12-01",
+    "sections": [
+      "Look back at recent changes",
+      "Avoid scratching and improvised treatments",
+      "Distinguish routine care from treatment",
+      "Get persistent symptoms assessed",
+      "Bring a short, useful record"
+    ]
   },
-  "Cookiespolicy.html": {"title": "Cookies Policy", "description": "Read the cookies policy for Dream Team Barbershop and its use of Google AdSense."},
-  "advertisingpolicy.html": {"title": "Advertising Policy", "description": "Learn about third-party advertising and the advertising policy for Dream Team Barbershop."},
-  "PrivacyPolicy.html": {"title": "Privacy Policy", "description": "Read the privacy policy for Dream Team Barbershop, including information about Google AdSense."},
-  "Termsandconditionsofuse.html": {"title": "Terms and Conditions", "description": "Read the terms and conditions for using the Dream Team Barbershop website."}
+  "Cookiespolicy.html": {
+    "title": "Cookies Policy",
+    "description": "Read the cookies policy for Dream Team Barbershop and its use of Google AdSense."
+  },
+  "advertisingpolicy.html": {
+    "title": "Advertising Policy",
+    "description": "Learn about third-party advertising and the advertising policy for Dream Team Barbershop."
+  },
+  "PrivacyPolicy.html": {
+    "title": "Privacy Policy",
+    "description": "Read the privacy policy for Dream Team Barbershop, including information about Google AdSense."
+  },
+  "Termsandconditionsofuse.html": {
+    "title": "Terms and Conditions",
+    "description": "Read the terms and conditions for using the Dream Team Barbershop website."
+  },
+  "how-to-ask-for-a-haircut.html": {
+    "title": "How to Explain the Haircut You Want",
+    "description": "Bring useful reference photos, explain top length and sides, and agree with your barber on a haircut you can style at home.",
+    "summary": "Turn a reference photo into a clear conversation about length, sides, neckline and daily styling.",
+    "category": "Haircuts",
+    "updated": "2026-12-01",
+    "sections": [
+      "Show the parts you like in a photo",
+      "Describe the top and sides separately",
+      "Explain your everyday routine",
+      "Confirm the outline and amount to remove",
+      "Check the result and learn one styling step"
+    ]
+  },
+  "when-to-get-a-haircut.html": {
+    "title": "How to Tell When Your Haircut Needs Maintenance",
+    "description": "Use changes in shape, styling effort, neckline and personal goals to plan your next haircut rather than following a fixed calendar.",
+    "summary": "Spot the difference between a cut that needs reshaping and hair you intentionally want to grow.",
+    "category": "Haircuts",
+    "updated": "2026-12-01",
+    "sections": [
+      "Check the areas that define the shape",
+      "Notice changes in styling effort",
+      "Decide whether you want maintenance or growth",
+      "Plan around the way you wear it",
+      "Make the next appointment more useful"
+    ]
+  },
+  "kids-first-haircut.html": {
+    "title": "Preparing Your Child for a Barbershop Visit",
+    "description": "Prepare for a child’s haircut with a simple explanation, clear length preferences and a conversation about comfort before the appointment.",
+    "summary": "Make the visit more familiar and explain your child’s haircut and comfort needs before work starts.",
+    "category": "Haircuts",
+    "updated": "2026-12-01",
+    "sections": [
+      "Explain what will happen in simple terms",
+      "Choose a time that fits your child",
+      "Agree on the haircut before starting",
+      "Share comfort needs early",
+      "Keep the follow-up practical"
+    ]
+  },
+  "taper-vs-fade.html": {
+    "title": "Taper vs. Fade: What to Discuss With Your Barber",
+    "description": "Understand how taper and fade language is used, then confirm the shortest length, transition height and top shape with a reference photo.",
+    "summary": "Go beyond a haircut name and agree on how close, how high and how connected the sides should look.",
+    "category": "Haircuts",
+    "updated": "2026-12-01",
+    "sections": [
+      "Start with the transition",
+      "Separate height from shortest length",
+      "Decide what happens on top",
+      "Use a photo to check the details",
+      "Choose the finish you want to live with"
+    ]
+  },
+  "styling-product-guide.html": {
+    "title": "Choosing a Styling Product: Hold, Finish and Wash-Out",
+    "description": "Compare styling products by hold, shine, application and wash-out, then learn the amount and technique used for your haircut.",
+    "summary": "Use the finish you want and the way you style to narrow your choices without chasing product labels.",
+    "category": "Hair care",
+    "updated": "2026-12-01",
+    "sections": [
+      "Choose the finish before the product name",
+      "Match it to the way you wear your hair",
+      "Learn the application, not just the brand",
+      "Check removal and comfort",
+      "Test one change at a time"
+    ]
+  },
+  "growing-out-short-hair.html": {
+    "title": "Growing Out a Short Haircut Without Losing the Plan",
+    "description": "Set a grow-out goal, preserve the length you need, and discuss which areas can be reshaped while your short haircut changes.",
+    "summary": "Use reference photos and clear trim limits to navigate the change from a short cut to a longer style.",
+    "category": "Haircuts",
+    "updated": "2026-12-01",
+    "sections": [
+      "Pick a direction you can explain",
+      "Say which length is off limits",
+      "Discuss reshaping separately from shortening",
+      "Try a temporary way to wear the stage",
+      "Review progress without chasing a deadline"
+    ]
+  }
 }

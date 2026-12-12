@@ -285,22 +285,5 @@
         "bytes": 31096
       }
     ]
-  },
-  "images/articulo/itchyscalp.jpg": {
-    "width": 640,
-    "height": 425,
-    "originalBytes": 32189,
-    "variants": [
-      {
-        "width": 320,
-        "src": "images/optimized/articulo-itchyscalp-320-a9df3df824.webp",
-        "bytes": 4118
-      },
-      {
-        "width": 640,
-        "src": "images/optimized/articulo-itchyscalp-640-5cfb205e3a.webp",
-        "bytes": 10154
-      }
-    ]
   }
 }
