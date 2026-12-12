@@ -42,7 +42,7 @@ address{font-style:normal}
 .tips-menu>summary::-webkit-details-marker{display:none}
 .tips-menu>summary::after{content:'⌄';font-size:1rem}
 .tips-menu[open]>summary::after{content:'⌃'}
-.tips-dropdown{position:absolute;top:calc(100% - 1px);right:max(24px,calc((100vw - 1160px)/2));width:min(760px,calc(100vw - 48px));display:grid;grid-template-columns:repeat(3,1fr);gap:28px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 24px #17232f18;padding:30px}
+.tips-dropdown{position:absolute;top:calc(100% - 1px);right:max(24px,calc((100vw - 1160px)/2));width:min(760px,calc(100vw - 48px));max-height:calc(100dvh - 100px);overflow-y:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:28px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 24px #17232f18;padding:30px}
 .tips-dropdown a{display:block;font-size:.86rem;line-height:1.4;padding-block:9px;text-decoration:none;color:var(--ink)}
 .tips-dropdown a:hover{text-decoration:underline}
 .menu-category{display:block;color:var(--red);font-weight:700;text-transform:uppercase;font-size:.68rem;letter-spacing:.12em;margin-bottom:7px}
@@ -157,6 +157,7 @@ textarea{resize:vertical;min-height:130px}
 .article-content img{max-width:100%;width:auto;height:auto;margin:30px auto;border-radius:var(--radius)}
 .article-content ul,.article-content ol{padding-left:25px}
 .article-content li{margin-bottom:10px}
+@media(max-width:800px){#site-nav{max-height:calc(100dvh - 100px);overflow-y:auto}.tips-dropdown{max-height:none;overflow:visible}}
 .article-booking{border-top:1px solid var(--line);padding-top:38px;margin-top:44px;display:flex;align-items:center;justify-content:space-between;gap:30px}
 .article-booking h2{font-size:1.9rem;margin:0}
 .article-booking .eyebrow{font-size:.65rem}

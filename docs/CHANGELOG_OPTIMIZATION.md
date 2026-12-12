@@ -51,3 +51,21 @@ Base de esta ronda: `16b1e1bc649e2d3c0414621b7c9c7c2462cbf51b`, recuperable en e
 Lighthouse final: portada 98/100, índice 99/100 y artículo medido 99/100 (móvil/escritorio); CLS 0 y accesibilidad/buenas prácticas/SEO 100 en las seis ejecuciones. Laboratorio aislado, sin publicidad/Analytics: no demuestra campo, INP, reservas o ingresos. Hashes, límites y procedencia en `performance/lighthouse-summary.json` y `performance/validation.json`. Los originales completos se guardan fuera del repo público. El commit de cierre posterior registra el SHA de esta implementación.
 
 Implementación de organización y presupuestos guardada en `3b116c8c3d78fd7066204bf94a9552d6965592d0`. El cierre de validación y los seis informes finales corresponden a sus archivos públicos. El respaldo completo de código/revisión es `../dreamteam-barbershop-backups/dreamteam-performance-ready-20261103.bundle`; reportes íntegros y capturas adicionales permanecen fuera del repo. Ningún despliegue ni cambio de cuenta ejecutado.
+
+
+## Ronda editorial — 1 de diciembre de 2026
+
+Base f7aa945d1bb0589ac810921383948402461b6a49; rama codex/expand-barber-guides. Seis artículos nuevos y seis reescritos en content/pages.json/editorial.json; imágenes alternativas verificadas; se retiran tres archivos de aceite sin uso, su manifiesto y entrada del optimizador. Generador actualizado para H2 semánticos, cuatro categorías, fechas, selección de portada, schema y sitemap. Menú móvil desplazable y pruebas con cantidades dinámicas. Build/check y 28 grupos de navegador pasan; políticas fuente idénticas a la base. Resumen, riesgos, fuentes y rutas en CONTENT_UPDATE_REVIEW.md. Sin publicación, PR remoto o cambio de cuentas en esta ronda.
+
+
+Implementación editorial guardada en 05a87e543116d85d91c5e354a7bb29aa68bd77dd. Bundle completo verificado en ../backups/dreamteam-content-20261201.bundle. El intento de push no modificó el remoto: Git no dispone de credenciales y no pudo solicitar usuario con la interacción desactivada. El conector también indica push:false. Continúan pendientes la sesión GitHub con escritura, PR, preview Firebase y aprobación final de despliegue. La vista local es el resultado revisable disponible.
+
+
+## Revisión AdSense — 11 de diciembre de 2026
+
+Revisión del dominio en AdSense, comparación de periodos y lectura de formatos/configuración/políticas. Preparado un borrador de una variable (chips de intención off), sin activar. La variante anterior de densidad se descartó por rangos/valores incompatibles con la propuesta. Se comprobó ads.txt/sitemap y que la nueva guía de cómo pedir un corte aún es 404. Solo documentación/evidencia pública añadidas; no hay cambios guardados en AdSense, código publicado o producción por esta sesión. Ver ADSENSE_REVIEW_2026-12-11.md.
+
+
+## Publicación autorizada — 11 de diciembre de 2026
+
+El propietario indicó «publica los nuevos articulos». Esta instrucción autoriza publicar la ronda editorial revisada (seis artículos nuevos, seis originales mejorados, colección y navegación) sin pedir de nuevo la aprobación final de esa publicación. Rama remota codex/expand-barber-guides creada por la sesión del propietario; código y assets revisados ya subidos mediante la interfaz de GitHub. Falta completar PR/preview y el workflow manual de producción. Mantener como rollback la versión previa de Firebase o el commit main f7aa945d1bb0589ac810921383948402461b6a49. La autorización de artículos no inicia el experimento de chips de AdSense, que sigue como borrador pendiente. Registrar SHA/PR/URL y verificación real al finalizar; no confundir commits con un despliegue.

@@ -65,3 +65,18 @@ Primero proteger reservas, lectura y estabilidad. No maximizar CTR aislado. Los 
 | Negocio | Conservar reservas y legibilidad junto con los ingresos | GA4 consentido y datos agregados Booksy autorizados |
 
 Revisar errores y destinos a 24/72 horas, y señales de adquisición/negocio a 7/28 días tras la publicación aprobada. Esos plazos organizan revisiones; no garantizan que un experimento haya reunido datos suficientes. No existe monitorización automática activa. Las exportaciones privadas, si se autorizan, se conservan fuera del repo y con fechas, moneda y alcance alineados.
+
+
+## Ronda editorial — 1 de diciembre de 2026
+
+Se añaden seis guías útiles y se revisan las seis existentes; no se cambian ajustes de AdSense ni se promete rendimiento. Las nuevas páginas editoriales usan el mismo loader que los artículos anteriores, sin bloques manuales nuevos; el índice permanece sin AdSense. Tras publicación aprobada, comparar visitas orgánicas, páginas de entrada, interacción con reservas y RPM con periodos suficientes, separando cambios de tráfico de cambios publicitarios. Las pruebas se ejecutan sin tráfico externo. Detalle en CONTENT_UPDATE_REVIEW.md.
+
+
+## Revisión AdSense — 11 de diciembre de 2026
+
+Borrador manual preparado: Dream Team - Sin chips - 2026-12-11, con chips de intención desactivados únicamente en la variante, 50% del tráfico, plazo mostrado de 90 días y elección automática del ganador desactivada para esta prueba. No se pulsó Run experiment. La hipótesis sigue sin demostrar; hay riesgo de menor ingreso. Reversión: Keep original. Conservar los demás formatos/exclusiones y solicitar la aprobación final exigida antes de iniciar. No persistir las pruebas de densidad exploradas y descartadas. Detalle en ADSENSE_REVIEW_2026-12-11.md.
+
+
+## Publicación autorizada — 11 de diciembre de 2026
+
+El propietario indicó «publica los nuevos articulos». Esta instrucción autoriza publicar la ronda editorial revisada (seis artículos nuevos, seis originales mejorados, colección y navegación) sin pedir de nuevo la aprobación final de esa publicación. Rama remota codex/expand-barber-guides creada por la sesión del propietario; código y assets revisados ya subidos mediante la interfaz de GitHub. Falta completar PR/preview y el workflow manual de producción. Mantener como rollback la versión previa de Firebase o el commit main f7aa945d1bb0589ac810921383948402461b6a49. La autorización de artículos no inicia el experimento de chips de AdSense, que sigue como borrador pendiente. Registrar SHA/PR/URL y verificación real al finalizar; no confundir commits con un despliegue.

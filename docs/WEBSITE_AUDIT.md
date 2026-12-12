@@ -121,3 +121,18 @@ Medición final secuencial, una ejecución por página y perfil, Lighthouse 13.6
 Accesibilidad, buenas prácticas y SEO automatizados: 100/100 en los seis runs finales. TBT móvil alrededor de 97–101 ms; escritorio 0 ms. **No se midió INP de campo ni se probó aumento de ingresos.** No se compara como experimento controlado con los runs de horas anteriores: variaron el momento y la salida aislada. Los resultados omiten anuncios/CMP/GA4. Los otros cinco artículos pasaron QA funcional, pero no se midieron con Lighthouse individualmente.
 
 El [resumen de medición](evidence/2026-11-03/performance/lighthouse-summary.json) contiene fecha, perfil, métricas, hashes de HTML/CSS/JS y de cada JSON original. Los informes completos permanecen en `../dreamteam-barbershop-backups/performance-20261103/` para evitar duplicados pesados en el repo público, incluida la detección inicial del retrato. El [cierre de esta ronda](evidence/2026-11-03/performance/validation.json) documenta generación determinista, preview y fuentes conservadas. La producción y los ajustes de AdSense siguen sin cambios.
+
+
+## Ronda editorial — 1 de diciembre de 2026
+
+La revisión del 1 de diciembre amplía seis artículos a doce y revisa los seis originales. Rama codex/expand-barber-guides desde main f7aa945d1bb0589ac810921383948402461b6a49. Pasan 19 HTML, 817 referencias, 54 Booksy, cero assets huérfanos y 28 grupos de navegador. Evidencia en docs/evidence/2026-12-01/content/. No se mide producción ni se atribuyen cambios de tráfico/ingresos. Detalle actual en CONTENT_UPDATE_REVIEW.md.
+
+
+## Revisión AdSense — 11 de diciembre de 2026
+
+Se revisaron los informes privados del dominio y el preview de AdSense por la interfaz. El ads.txt público coincide con el publisher; el sitemap conserva seis guías y una ruta nueva devuelve 404. No asumir que la ronda editorial local está publicada. La evidencia pública está en evidence/2026-12-11/public-adsense-check.json; los datos financieros no se exportan al repo. Detalle en ADSENSE_REVIEW_2026-12-11.md.
+
+
+## Publicación autorizada — 11 de diciembre de 2026
+
+El propietario indicó «publica los nuevos articulos». Esta instrucción autoriza publicar la ronda editorial revisada (seis artículos nuevos, seis originales mejorados, colección y navegación) sin pedir de nuevo la aprobación final de esa publicación. Rama remota codex/expand-barber-guides creada por la sesión del propietario; código y assets revisados ya subidos mediante la interfaz de GitHub. Falta completar PR/preview y el workflow manual de producción. Mantener como rollback la versión previa de Firebase o el commit main f7aa945d1bb0589ac810921383948402461b6a49. La autorización de artículos no inicia el experimento de chips de AdSense, que sigue como borrador pendiente. Registrar SHA/PR/URL y verificación real al finalizar; no confundir commits con un despliegue.

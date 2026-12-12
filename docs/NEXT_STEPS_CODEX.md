@@ -62,3 +62,21 @@ Las evidencias nuevas están en `docs/evidence/2026-11-03/performance/`. Los inf
 Backup de esta ronda: `../dreamteam-barbershop-backups/dreamteam-performance-ready-20261103.bundle`. El cierre posterior registra su commit; verificar `git log` y `git bundle verify` para recuperar. Se conserva la vista de revisión existente en 4175. No hay push, PR ni publicación, y los cambios de áreas/carga de AdSense están solamente propuestos en el plan. Todavía faltan acceso de escritura GitHub, Firebase correcto y aprobación final, además de las revisiones de consentimiento/textos señaladas.
 
 Commit de implementación revisable: `3b116c8c3d78fd7066204bf94a9552d6965592d0`. El commit documental posterior solo registra este cierre. La rama y su bundle incluyen la evidencia compacta; los seis JSON originales están en el directorio de respaldo de rendimiento. Para reproducir capturas de portada usar AUDIT_CAPTURE_HOME=true, porque por defecto se guardan solo las dos vistas editoriales nuevas.
+
+
+## Ronda editorial — 1 de diciembre de 2026
+
+Continuar la ronda editorial en website para adsesnse/dreamteam-content-update, rama codex/expand-barber-guides, base f7aa945d1bb0589ac810921383948402461b6a49. Seis guías nuevas y seis originales mejoradas; 19 HTML, doce guías/cuatro categorías, 817 referencias, 54 enlaces Booksy, 28 grupos de navegador aprobados. No restaurar el texto antiguo ni la foto de aceite del artículo de picor: el usuario autorizó mejorar los artículos. Leer CONTENT_UPDATE_REVIEW.md y git status/log. Vista local aislada en http://127.0.0.1:4186/barber-tips.html (si el proceso terminó, iniciar preview con PORT=4186). La conexión GitHub es de lectura y la sesión web está cerrada: falta acceso de escritura para subir/abrir PR y obtener preview Firebase. No afirmar PR o publicación. Completar PR/preview antes de pedir aprobación final de producción. Conservar las seis rutas originales, políticas, reservas, contactos, integraciones y hosting; no tocar el otro proyecto excluido.
+
+
+Implementación editorial guardada en 05a87e543116d85d91c5e354a7bb29aa68bd77dd. Bundle completo verificado en ../backups/dreamteam-content-20261201.bundle. El intento de push no modificó el remoto: Git no dispone de credenciales y no pudo solicitar usuario con la interacción desactivada. El conector también indica push:false. Continúan pendientes la sesión GitHub con escritura, PR, preview Firebase y aprobación final de despliegue. La vista local es el resultado revisable disponible.
+
+
+## Revisión AdSense — 11 de diciembre de 2026
+
+Prioridad actual: mejora de Google AdSense de Dream Team confirmada por el propietario. Revisar ADSENSE_REVIEW_2026-12-11.md antes de actuar. Borrador en https://adsense.google.com/adsense/u/1/pub-4652560092630616/myads/sites/create-experiment?url=dreamteambarbershop.com, nombre Dream Team - Sin chips - 2026-12-11, chips off solo en variante, 50%/90 días, Automatically choose winner off. No se pulsó Run experiment; obtener aprobación final por el prompt maestro antes de iniciar. Si se perdió, reconstruir y verificar solo esa opción. No restaurar ni guardar el borrador descartado de densidad. Los datos privados están solo en el chat. Ads.txt verificado; los seis nuevos artículos siguen sin publicación (ruta nueva 404), no afirmar ingresos nuevos ni publicación. No tocar otros proyectos o sitios de la cuenta.
+
+
+## Publicación autorizada — 11 de diciembre de 2026
+
+El propietario indicó «publica los nuevos articulos». Esta instrucción autoriza publicar la ronda editorial revisada (seis artículos nuevos, seis originales mejorados, colección y navegación) sin pedir de nuevo la aprobación final de esa publicación. Rama remota codex/expand-barber-guides creada por la sesión del propietario; código y assets revisados ya subidos mediante la interfaz de GitHub. Falta completar PR/preview y el workflow manual de producción. Mantener como rollback la versión previa de Firebase o el commit main f7aa945d1bb0589ac810921383948402461b6a49. La autorización de artículos no inicia el experimento de chips de AdSense, que sigue como borrador pendiente. Registrar SHA/PR/URL y verificación real al finalizar; no confundir commits con un despliegue.
