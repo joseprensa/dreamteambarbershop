@@ -23,7 +23,7 @@ const output=process.env.AUDIT_OUTPUT_DIR||`docs/evidence/${auditDate}/performan
    const data=await page.evaluate(()=>({main:document.querySelectorAll('main').length,unlabelled:[...document.querySelectorAll('input:not([type=hidden]),textarea')].filter(i=>!i.labels.length).length,ids:[...document.querySelectorAll('[id]')].map(e=>e.id)}));
    assert.equal(data.main,1);assert.equal(data.unlabelled,0);assert.equal(data.ids.length,new Set(data.ids).size);
    const source=pages.find(p=>p.file===file);
-   if(source){const preserved=await page.evaluate(html=>{const d=new DOMParser().parseFromString(html,'text/html');const current=document.querySelector('article.article-content').cloneNode(true);current.querySelector('.article-heading').remove();current.querySelectorAll('[data-reader-tools]').forEach(e=>e.remove());const clean=s=>s.replace(/\s+/g,' ').trim();return clean(d.body.textContent)===clean(current.textContent);},source.html);assert(preserved,'Existing article/policy text changed or lost: '+file);}
+   if(source){const preserved=await page.evaluate(html=>{const d=new DOMParser().parseFromString(html,'text/html');const current=document.querySelector('article.article-content').cloneNode(true);current.querySelector('.article-heading').remove();current.querySelectorAll('[data-reader-tools]').forEach(e=>e.remove());const clean=s=>s.replace(/\s+/g,' ').trim();return clean(d.body.textContent)===clean(current.textContent);},source.html);assert(preserved,'Authored article/policy text changed or lost: '+file);}
    if(source?.kind==='article'){
     const sourceImage=manifest[source.image.replace(/^\.\//,'')];
     const displayedWidth=await page.locator('.article-content img').evaluate(img=>img.getBoundingClientRect().width);
@@ -35,26 +35,37 @@ const output=process.env.AUDIT_OUTPUT_DIR||`docs/evidence/${auditDate}/performan
     await page.waitForFunction(id=>{const box=document.querySelector(id).getBoundingClientRect();return box.bottom>0&&box.top<innerHeight&&box.width>0;},target);
     const related=await page.locator('.guides-section .guide-card').first().getAttribute('href');assert.equal(editorial[related].category,editorial[file].category,'First related guide should match the topic');
    }
-   results.push({page:file,status:'passed',checks:'One H1/main, labels, IDs; full original article/policy text preserved.'});
+   results.push({page:file,status:'passed',checks:'One H1/main, labels, IDs; full authored article/policy text preserved.'});
   }
   for(const file of ['barber-tips.html',...pages.filter(p=>p.kind==='article').map(p=>p.file)])for(const width of [320,390,768,1440]){
    await page.setViewportSize({width,height:900});await page.goto(base+'/'+file,{waitUntil:'load'});
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Horizontal overflow in '+file+' at '+width);
   }
   await page.setViewportSize({width:390,height:844});await page.goto(base+'/barber-tips.html',{waitUntil:'load'});
-  assert.equal(await page.locator('.guide-category .guide-card').count(),6);
+  assert.equal(await page.locator('.guide-category .guide-card').count(),pages.filter(p=>p.kind==='article').length);
   const guideImage=page.locator('.guide-category .guide-card img').first();await guideImage.scrollIntoViewIfNeeded();await page.waitForFunction(()=>document.querySelector('.guide-category .guide-card img').naturalWidth>0);
   const mobileCard=await guideImage.evaluate(img=>({renderedWidth:img.getBoundingClientRect().width,sourceWidth:img.naturalWidth,currentSrc:img.currentSrc}));
   const selectedVariant=Object.values(manifest).flatMap(i=>i.variants).find(v=>new URL(mobileCard.currentSrc).pathname.endsWith('/'+v.src));
   assert(selectedVariant&&selectedVariant.width<=320,'Mobile guide cards should use small responsive image variants');
   assert(mobileCard.renderedWidth<=121);
-  results.push({feature:'editorial navigation',status:'passed',checks:'Six categorized guides, topic anchors, same-category related guides, all seven editorial pages at 320/390/768/1440 without overflow.',mobileCard});
+  results.push({feature:'editorial navigation',status:'passed',checks:`${pages.filter(p=>p.kind==='article').length} categorized guides, topic anchors, same-category related guides; hub and all articles at 320/390/768/1440 without overflow.`,mobileCard});
   for(const width of [320,390,768,1440]){
    await page.setViewportSize({width,height:900});await page.goto(base+'/',{waitUntil:'load'});
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Horizontal overflow at '+width);
    if(width<=800){const button=page.getByRole('button',{name:/Menu/});await button.click();assert.equal(await button.getAttribute('aria-expanded'),'true');await page.keyboard.press('Escape');assert.equal(await button.getAttribute('aria-expanded'),'false');assert(await button.evaluate(e=>e===document.activeElement));await button.click();await page.locator('#site-nav a[href="#services"]').click();assert.equal(await button.getAttribute('aria-expanded'),'false');}
    results.push({viewport:width,status:'passed',checks:'No horizontal overflow; mobile menu, Escape/focus and service link where applicable.'});
   }
+  await page.setViewportSize({width:1440,height:1000});await page.goto(base+'/',{waitUntil:'load'});
+  assert.equal(await page.locator('.guides-section .guide-card').count(),6,'Home should retain a short selection of guides');
+  for(const width of [320,390]){
+   await page.setViewportSize({width,height:759});await page.goto(base+'/barber-tips.html',{waitUntil:'load'});
+   await page.getByRole('button',{name:/Menu/}).click();await page.locator('.tips-menu summary').click();
+   const lastCategory=page.locator('.tips-dropdown a[href="barber-tips.html#scalp-care"]');
+   await lastCategory.scrollIntoViewIfNeeded();assert(await lastCategory.isVisible());await lastCategory.click();
+   assert.equal(new URL(page.url()).hash,'#scalp-care');
+   assert.equal(await page.getByRole('button',{name:/Menu/}).getAttribute('aria-expanded'),'false');
+  }
+  results.push({feature:'expanded guide menu',status:'passed',checks:'Last category reachable in expanded mobile menu at 320/390; category link closes menu. Home retains six featured guides.'});
   await page.setViewportSize({width:1440,height:1000});await page.goto(base+'/',{waitUntil:'load'});
   await page.locator('.tips-menu summary').click();await page.keyboard.press('Escape');assert.equal(await page.locator('.tips-menu').getAttribute('open'),null);
   const first=page.locator('a[data-gallery]').first();await first.click();await page.waitForFunction(()=>document.querySelector('.lightbox img').naturalWidth>0);
@@ -76,7 +87,7 @@ const output=process.env.AUDIT_OUTPUT_DIR||`docs/evidence/${auditDate}/performan
    await page.screenshot({path:output+`/${width===390?'mobile':'desktop'}-after.png`,fullPage:true,animations:'disabled'});
    if(width===1440)await page.screenshot({path:output+'/desktop-hero-after.png',fullPage:false,animations:'disabled'});
   }
-  for(const file of ['barber-tips.html','beardgrowth.html']){
+  for(const file of ['barber-tips.html','how-to-ask-for-a-haircut.html','itchyscalp.html']){
    await page.setViewportSize({width:390,height:844});await page.goto(base+'/'+file,{waitUntil:'load'});
    const height=await page.evaluate(()=>document.documentElement.scrollHeight);
    for(let y=0;y<height;y+=700){await page.evaluate(y=>scrollTo(0,y),y);await page.waitForTimeout(80);}

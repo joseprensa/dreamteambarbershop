@@ -3,7 +3,7 @@ const path=require('node:path');
 const {createHash}=require('node:crypto');
 const sharp=require(process.env.AUDIT_SHARP_MODULE||'sharp');
 (async()=>{
- const files=['images/banner/billar.jpg','images/about.jpg','images/team/04.jpg',...Array.from({length:8},(_,i)=>`images/portfolio/${String(i+1).padStart(2,'0')}.jpg`),...['beardgrowth.jpg','beardhealth.jpg','hairroot&tip.jpg','hairtype.png','healthyscalp.jpg','itchyscalp.jpg'].map(x=>'images/articulo/'+x)];
+ const files=['images/banner/billar.jpg','images/about.jpg','images/team/04.jpg',...Array.from({length:8},(_,i)=>`images/portfolio/${String(i+1).padStart(2,'0')}.jpg`),...['beardgrowth.jpg','beardhealth.jpg','hairroot&tip.jpg','hairtype.png','healthyscalp.jpg'].map(x=>'images/articulo/'+x)];
  await fs.mkdir('public/images/optimized',{recursive:true});
  const manifest={};
  for(const file of files){
