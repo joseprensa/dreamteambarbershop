@@ -1,0 +1,50 @@
+{
+  "base": "f7aa945d1bb0589ac810921383948402461b6a49",
+  "articles": 12,
+  "newArticles": [
+    "how-to-ask-for-a-haircut.html",
+    "when-to-get-a-haircut.html",
+    "kids-first-haircut.html",
+    "taper-vs-fade.html",
+    "styling-product-guide.html",
+    "growing-out-short-hair.html"
+  ],
+  "revisedArticles": [
+    "beardgrowth.html",
+    "beardhealth.html",
+    "hairtipsandroots.html",
+    "hairtype.html",
+    "healthyscalp.html",
+    "itchyscalp.html"
+  ],
+  "policiesUnchanged": true,
+  "oldRoutesRetained": true,
+  "note": "Local content validation only; no live release or external events.",
+  "staticChecks": {
+    "status": "passed",
+    "documents": 19,
+    "uniqueTitles": 19,
+    "localReferences": 817,
+    "bookingLinksChecked": 54,
+    "publicFiles": 77,
+    "orphanAssets": 0,
+    "performance": {
+      "cssBytes": 16566,
+      "javascriptBytes": 3666,
+      "largestHtml": {
+        "file": "index.html",
+        "bytes": 23272
+      },
+      "largestOptimizedImageBytes": 125712,
+      "budgets": {
+        "htmlBytes": 40960,
+        "cssBytes": 24576,
+        "javascriptBytes": 8192,
+        "optimizedImageBytes": 131072,
+        "localStylesheetsPerPage": 1,
+        "localScriptsPerPage": 1
+      }
+    },
+    "checks": "Case-sensitive assets and srcsets, no orphan assets, article contents/headings, size and dependency budgets, fragments, landmarks, dimensions, source destinations, script counts, schema JSON, sitemap, syntax."
+  }
+}
